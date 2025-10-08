@@ -19,15 +19,18 @@ while (altitude > 0 ) {
 
  
 }
+
+function checkLandingResult(){
 if (speed < 20 && isGearsReadyForLanding ==true)    {
-        console.log(" It was a perfect landing. ");
+            alert(" It was a perfect landing. ");
+        }
+    else 
+        {
+           alert(`Fail at the landing , and the speed is  ${speed}`);
     }
- else 
-    {
-        console.log(`Fail at the landing , and the speed is  ${speed}`)
-   }
+}
 
-
+setTimeout(checkLandingResult,2000);
 
 
     
